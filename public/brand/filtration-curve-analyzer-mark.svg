@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="name">
+  <title id="name">Filtration Curve Analyzer</title>
+  <path fill="#063247" d="M7 17a6 6 0 0 1 6-6h42l-12 12H31L19 35H7V17Z"/>
+  <path fill="#063247" d="M7 43h16l12-12h22v16a6 6 0 0 1-6 6H7V43Z"/>
+</svg>

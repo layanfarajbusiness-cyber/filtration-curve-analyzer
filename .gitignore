@@ -1,0 +1,40 @@
+# Dependencies and generated files
+/node_modules/
+/.next/
+/out/
+/dist/
+/dist-desktop/
+/release/
+/squashfs-root/
+/.vercel/
+/next-env.d.ts
+*.tsbuildinfo
+
+# Local data and configuration
+/src/data/filter-runs/
+/data/
+/.env*
+!/.env.example
+*.csv
+*.xls
+*.xlsx
+!/public/examples/synthetic-filtration.csv
+!/public/examples/synthetic-curved-run.csv
+*.pem
+*.key
+*.log
+
+# Installer outputs and OS metadata
+*.AppImage
+*.exe
+*.dmg
+*.deb
+*.rpm
+.DS_Store
+
+# Local reports, archives, and credentials
+*.zip
+*.p12
+*.pfx
+*.jks
+/*.html
